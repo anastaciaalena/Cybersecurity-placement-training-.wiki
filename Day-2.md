@@ -1,0 +1,6 @@
+Burpsuite :- 
+![1000017722](https://github.com/user-attachments/assets/5441ccfc-110c-4af4-9979-7ae74f447162)
+![1000017720](https://github.com/user-attachments/assets/6253d83a-e7d5-4c67-bab4-74e202cd418b)
+![1000017721](https://github.com/user-attachments/assets/150b7a87-9ff0-4553-ae77-fbdcd6d7a2e5)
+![1000017719](https://github.com/user-attachments/assets/2f0720c9-41ac-4b23-aca2-74690f1463f1)
+Procedure: step 1:Search payload Step 2:copy the payload link Step 3:download the payload from gticlone(terminal) Step 4:Open burpsuite and click the proxy next click open browser Step 5:Go to the text fire.net(altoro mutual)sign in page and enter name,password Step 6:Turn interceptor on in the burpsuite and click login in website Step 7:Burpsuite capture the password and name Step 8:To specify the parameter, Right click the burpsuite page and then click 'send to intruder' Step 9:In intruder page click the captured password and click add$ symbol.Next go to payload select load option and open XSS file(downloaded file)click start attack Step 10:If variation in the length pick any one length and right click the page and go to request browser. Copy the link and search in firefox.
